@@ -14,14 +14,14 @@ My projects trade on their own little exchange:
 
 <!-- board:start -->
 ```diff
-@@ BO EXCHANGE · SESSION 2026-12-03 · OPEN 24/7 @@
+@@ BO EXCHANGE · SESSION 2026-12-04 · OPEN 24/7 @@
   CODE     STARS   +7D       %  DOWNLOADS/WK   VER      LISTING
-+ BO-INDEX   135   +23  +20.5%          5.6k            all listings
-+ TCV        116   +17  +17.2%          5.5k   3.6.0    TradeCanvas · trading charts
-+ BOG         14    +4  +40.0%           114   3.3.2    bo-grid · price-board grid
-+ DSA          1    +1     NEW             0   0.2.7    densa · live-data toolkit, Rust
++ BO-INDEX   136   +18  +15.3%          5.7k            all listings
++ TCV        116   +14  +13.7%          5.6k   3.6.0    TradeCanvas · trading charts
++ BOG         15    +4  +36.4%           136   3.3.2    bo-grid · price-board grid
+! DSA          1     0    0.0%             0   0.2.7    densa · live-data toolkit, Rust
 ! FSP          0     0    0.0%             -   dev      Fansipan · desktop terminal
-+ SVT          4    +1  +33.3%             -   alpha    Sveltier · UI kit for AI agents
+! SVT          4     0    0.0%             -   alpha    Sveltier · UI kit for AI agents
 ! BCN          0     0    0.0%             -   dev      beacon-parser · analytics tag QA
 - BUG      9999+    -1   -0.0%             -   main     bugs · one fewer every day
 ```
